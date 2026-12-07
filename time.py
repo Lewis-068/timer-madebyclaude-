@@ -335,14 +335,6 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </body>
 </html>
 """
-[theme]
-base = "dark"
-primaryColor = "#F3B562"
-backgroundColor = "#0F1724"
-secondaryBackgroundColor = "#17223A"
-textColor = "#EDE6D6"
-
-[browser]
 gatherUsageStats = false
 
 components.html(HTML.replace("__CFG__", json.dumps(cfg)), height=640, scrolling=False)
