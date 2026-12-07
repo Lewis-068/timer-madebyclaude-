@@ -335,6 +335,3 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </body>
 </html>
 """
-gatherUsageStats = false
-
-components.html(HTML.replace("__CFG__", json.dumps(cfg)), height=640, scrolling=False)
